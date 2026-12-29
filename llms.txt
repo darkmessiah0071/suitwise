@@ -1,0 +1,41 @@
+# Suitwise
+
+> A Chrome extension with 28 solitaire games. A solver on the player's computer checks that each deal can be won, and a coach explains its hints in plain words.
+
+Suitwise is for people who play solitaire in the browser and want fair deals, no ads, and a way to get better. It opens as a popup, in Chrome's side panel, or in a full tab. It works offline and collects no personal data.
+
+## What it does
+
+- Deals games that the solver has already won, so there is always a way through. Players can also switch to random deals.
+- Gives unlimited hints and undo.
+- Explains why a hint is a good move.
+- Proves when a game can no longer be won and goes back to the last winnable point (Premium).
+- Reviews a game and names the move that decided it (Premium).
+- Uses the classic numbering for FreeCell deals.
+
+## Games
+
+- Classics: Klondike; Klondike, draw 3; Klondike, Vegas rules; Double Klondike; Easthaven; Canfield; Forty Thieves
+- Spider family: Spider, 1 suit; Spider, 2 suits; Spider, 4 suits; Spiderette; Simple Simon; Scorpion; Wasp
+- Open games: FreeCell; Yukon; Russian; Baker's Game; Eight Off; Seahaven Towers; Penguin; Beleaguered Castle; Baker's Dozen
+- Quick games: Pyramid; TriPeaks; Golf; Black Hole; Aces Up
+
+## Basic
+
+Klondike draw 1, Klondike draw 3, Spider with one suit and FreeCell. Unlimited winnable deals, undo and hints. 3 coach explanations a day, 4 daily deals, stats, streaks, a four-colour deck, large cards, a left-handed table and full keyboard play. No ads and no time limit.
+
+## Premium
+
+All 28 games, unlimited explanations, dead-end watch, game reviews, a 30-day archive of daily deals, detailed stats, and extra tables, decks and card backs. Three options, in US dollars:
+
+- Monthly: $2.99
+- Yearly: $14.99
+- Lifetime: $29.99, paid once
+
+## Links
+
+- [Website](https://darkmessiah0071.github.io/suitwise/)
+- [Privacy policy](https://darkmessiah0071.github.io/suitwise/privacy.html)
+- [Terms](https://darkmessiah0071.github.io/suitwise/terms.html)
+- [Support](https://github.com/darkmessiah0071/suitwise/issues)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/fpcphjhppkbnecfnnaflmbeoaacaopca) (once approved)
