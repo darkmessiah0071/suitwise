@@ -38,4 +38,4 @@ All 28 games, unlimited explanations, dead-end watch, game reviews, a 30-day arc
 - [Privacy policy](https://darkmessiah0071.github.io/suitwise/privacy.html)
 - [Terms](https://darkmessiah0071.github.io/suitwise/terms.html)
 - [Support](https://github.com/darkmessiah0071/suitwise/issues)
-- [Chrome Web Store](https://chromewebstore.google.com/detail/fpcphjhppkbnecfnnaflmbeoaacaopca) (once approved)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/fpcphjhppkbnecfnnaflmbeoaacaopca)

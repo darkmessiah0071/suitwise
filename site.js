@@ -1,6 +1,6 @@
 // After the Chrome Web Store approves Suitwise, change false to true and publish again.
 'use strict';
-const LIVE = false;
+const LIVE = true;
 const STORE = 'https://chromewebstore.google.com/detail/fpcphjhppkbnecfnnaflmbeoaacaopca';
 document.querySelectorAll('.get').forEach(p => {
   const a = document.createElement(LIVE ? 'a' : 'span');
